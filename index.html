@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Soirée Jeune de Khalil - حنة السلطان</title>
-    <!-- Polices arabes calligraphiques et orientales luxueuses -->
     <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -18,15 +17,11 @@
             --burgundy-dark: #4e1321;
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             background-color: #EFEAE1;
-            background-image: radial-gradient(circle, rgba(212, 175, 55, 0.12) 1.5px, transparent 1.5px), 
+            background-image: radial-gradient(circle, rgba(212, 175, 55, 0.12) 1.5px, transparent 1.5px),
                               linear-gradient(135deg, #FBF9F4 0%, #EFE8DC 100%);
             background-size: 24px 24px, 100% 100%;
             color: var(--text-dark);
@@ -40,10 +35,7 @@
         /* ÉCRAN DE SÉLECTION DE LANGUE */
         #language-screen {
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
+            inset: 0;
             background: linear-gradient(135deg, rgba(78, 19, 33, 0.92), rgba(44, 36, 30, 0.92)), url('photo-khalil.jpg') no-repeat center center/cover;
             background-blend-mode: overlay;
             display: flex;
@@ -64,19 +56,8 @@
             text-align: center;
         }
 
-        .lang-card h1 {
-            font-family: 'Cinzel', serif;
-            color: var(--burgundy);
-            font-size: 28px;
-            margin-bottom: 5px;
-        }
-
-        .lang-card h2 {
-            font-family: 'Amiri', serif;
-            color: var(--gold-dark);
-            font-size: 23px;
-            margin-bottom: 25px;
-        }
+        .lang-card h1 { font-family: 'Cinzel', serif; color: var(--burgundy); font-size: 28px; margin-bottom: 5px; }
+        .lang-card h2 { font-family: 'Amiri', serif; color: var(--gold-dark); font-size: 23px; margin-bottom: 25px; }
 
         .lang-btn {
             display: block;
@@ -93,13 +74,9 @@
             font-family: 'Cinzel', serif;
         }
 
-        .lang-btn:hover {
-            background: var(--gold);
-            color: var(--text-dark);
-            transform: translateY(-2px);
-        }
+        .lang-btn:hover { background: var(--gold); color: var(--text-dark); transform: translateY(-2px); }
 
-        /* CONTENEUR PRINCIPAL DE L'INVITATION (FORMAT SMARTPHONE PLEIN ÉCRAN) */
+        /* CONTENEUR PRINCIPAL */
         #main-content {
             display: none;
             width: 100%;
@@ -117,7 +94,6 @@
             align-items: center;
         }
 
-        /* LECTEUR AUDIO FLOTTANT */
         .audio-control {
             position: fixed;
             top: 15px;
@@ -137,26 +113,9 @@
             font-size: 20px;
         }
 
-        /* EN-TÊTE ORNEMENTAL */
-        .ornament-header {
-            text-align: center;
-            margin-bottom: 15px;
-            width: 100%;
-        }
-
-        .bismillah {
-            font-size: 1.9rem;
-            color: var(--burgundy);
-            font-family: 'Aref Ruqaa', 'Amiri', serif;
-            margin-bottom: 5px;
-        }
-
-        .sub-bismillah {
-            font-size: 1rem;
-            color: #6b5e54;
-            margin-bottom: 12px;
-            font-family: 'Amiri', serif;
-        }
+        .ornament-header { text-align: center; margin-bottom: 15px; width: 100%; }
+        .bismillah { font-size: 1.9rem; color: var(--burgundy); font-family: 'Aref Ruqaa', 'Amiri', serif; margin-bottom: 5px; }
+        .sub-bismillah { font-size: 1rem; color: #6b5e54; margin-bottom: 12px; }
 
         .divider-ornament {
             display: flex;
@@ -175,25 +134,9 @@
             margin: 0 15px;
         }
 
-        /* PARENTS / FAMILLE QUI INVITE */
-        .family-intro {
-            font-size: 1.15rem;
-            color: #5c5046;
-            text-align: center;
-            margin-bottom: 6px;
-        }
+        .family-intro { font-size: 1.15rem; color: #5c5046; text-align: center; margin-bottom: 6px; }
+        .family-name { font-size: 1.55rem; line-height: 1.7; color: var(--burgundy); font-weight: bold; text-align: center; margin-bottom: 18px; }
 
-        .family-name {
-            font-size: 1.55rem;
-            line-height: 1.7;
-            color: var(--burgundy);
-            font-weight: bold;
-            text-align: center;
-            margin-bottom: 18px;
-            font-family: 'Amiri', serif;
-        }
-
-        /* TITRE ARABESQUE ROYAL : حنة السلطان / ابنهما / خليل */
         .royal-title-block {
             text-align: center;
             margin: 10px 0 20px;
@@ -213,13 +156,7 @@
             line-height: 1.4;
         }
 
-        .arabesque-son-label {
-            font-family: 'Amiri', serif;
-            font-size: 1.25rem;
-            color: var(--burgundy);
-            margin: 4px 0;
-            font-style: italic;
-        }
+        .arabesque-son-label { font-size: 1.25rem; color: var(--burgundy); margin: 4px 0; font-style: italic; }
 
         .arabesque-groom-name {
             font-family: 'Aref Ruqaa', 'Cinzel', serif;
@@ -230,7 +167,6 @@
             letter-spacing: 1px;
         }
 
-        /* CADRE ROYAL DE LA PHOTO (ARCHE ORIENTALE) */
         .photo-frame-container {
             position: relative;
             width: 265px;
@@ -251,15 +187,7 @@
             border-radius: 125px 125px 10px 10px;
         }
 
-        /* TEXTE CINÉMATIQUE */
-        .cinematic-text {
-            font-size: 1.25rem;
-            line-height: 1.9;
-            color: var(--text-dark);
-            text-align: center;
-            margin: 10px 0 20px;
-            padding: 0 12px;
-        }
+        .cinematic-text { font-size: 1.25rem; line-height: 1.9; text-align: center; margin: 10px 0 20px; padding: 0 12px; }
 
         .cinematic-line {
             display: block;
@@ -272,14 +200,8 @@
         .cinematic-line:nth-child(2) { animation-delay: 1.3s; }
         .cinematic-line:nth-child(3) { animation-delay: 2.2s; }
 
-        @keyframes cinematicReveal {
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
+        @keyframes cinematicReveal { to { opacity: 1; transform: translateY(0); } }
 
-        /* SECTION PROGRAMME ET LIEU */
         .program-section {
             width: 100%;
             background: rgba(255, 255, 255, 0.9);
@@ -291,42 +213,29 @@
             box-shadow: 0 6px 18px rgba(107, 29, 47, 0.06);
         }
 
-        .program-block {
-            margin-bottom: 12px;
-        }
+        .program-block { margin-bottom: 12px; }
 
-        .program-title {
-            font-size: 1.45rem;
-            color: var(--burgundy);
+        /* DATE (NOUVEAU) */
+        .date-display {
+            font-size: 1.6rem;
+            color: var(--gold-dark);
             font-weight: bold;
-            font-family: 'Amiri', serif;
+            line-height: 1.5;
+            margin-bottom: 10px;
         }
 
-        .program-time {
-            font-size: 1.15rem;
-            color: #4a3f35;
-            margin-top: 4px;
-        }
+        .program-title { font-size: 1.45rem; color: var(--burgundy); font-weight: bold; }
+        .program-time { font-size: 1.15rem; color: #4a3f35; margin-top: 4px; }
+        .venue-name { font-size: 1.3rem; color: var(--burgundy); font-weight: bold; margin-top: 5px; }
+        .venue-city { font-size: 1.05rem; color: #665a4e; margin-bottom: 14px; }
 
-        .venue-name {
-            font-size: 1.3rem;
-            color: var(--burgundy);
-            font-weight: bold;
-            margin-top: 5px;
-        }
-
-        .venue-city {
-            font-size: 1.05rem;
-            color: #665a4e;
-            margin-bottom: 14px;
-        }
+        .action-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
 
         .map-btn {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            margin-top: 5px;
-            padding: 11px 22px;
+            padding: 11px 20px;
             background: var(--burgundy);
             color: white;
             text-decoration: none;
@@ -334,17 +243,14 @@
             border-radius: 25px;
             font-size: 1rem;
             font-weight: bold;
+            font-family: inherit;
+            cursor: pointer;
             box-shadow: 0 4px 12px rgba(107, 29, 47, 0.25);
             transition: all 0.3s;
         }
 
-        .map-btn:hover {
-            background: var(--gold);
-            color: var(--text-dark);
-            transform: translateY(-2px);
-        }
+        .map-btn:hover { background: var(--gold); color: var(--text-dark); transform: translateY(-2px); }
 
-        /* FORMULAIRE RSVP */
         .rsvp-container {
             width: 100%;
             background: #FAF6EE;
@@ -354,25 +260,9 @@
             margin: 15px 0 25px;
         }
 
-        .rsvp-container h3 {
-            text-align: center;
-            color: var(--burgundy);
-            margin-bottom: 15px;
-            font-family: 'Cinzel', 'Amiri', serif;
-            font-size: 1.2rem;
-        }
-
-        .form-group {
-            margin-bottom: 12px;
-        }
-
-        .form-group label {
-            display: block;
-            margin-bottom: 4px;
-            font-weight: bold;
-            font-size: 1rem;
-            color: var(--burgundy);
-        }
+        .rsvp-container h3 { text-align: center; color: var(--burgundy); margin-bottom: 15px; font-family: 'Cinzel', 'Amiri', serif; font-size: 1.2rem; }
+        .form-group { margin-bottom: 12px; }
+        .form-group label { display: block; margin-bottom: 4px; font-weight: bold; font-size: 1rem; color: var(--burgundy); }
 
         .form-group input, .form-group select, .form-group textarea {
             width: 100%;
@@ -400,12 +290,19 @@
             transition: all 0.3s;
         }
 
-        .submit-btn:hover {
-            background: var(--burgundy);
-            color: white;
+        .submit-btn:hover { background: var(--burgundy); color: white; }
+        .submit-btn:disabled { opacity: 0.6; cursor: wait; }
+
+        .thanks-msg {
+            display: none;
+            text-align: center;
+            color: var(--burgundy);
+            font-size: 1.2rem;
+            font-weight: bold;
+            line-height: 1.7;
+            padding: 10px 0;
         }
 
-        /* BANNIÈRE PIED DE PAGE JT'INVITE (HARMONISÉE & AVEC INSTAGRAM) */
         footer {
             width: calc(100% + 40px);
             margin-left: -20px;
@@ -418,20 +315,8 @@
             margin-top: auto;
         }
 
-        .footer-content {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-            flex-wrap: wrap;
-            font-size: 0.95rem;
-        }
-
-        .footer-logo-link {
-            display: flex;
-            align-items: center;
-            text-decoration: none;
-        }
+        .footer-content { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; font-size: 0.95rem; }
+        .footer-logo-link { display: flex; align-items: center; text-decoration: none; }
 
         .footer-logo {
             width: 36px;
@@ -442,9 +327,7 @@
             transition: transform 0.2s;
         }
 
-        .footer-logo:hover {
-            transform: scale(1.08);
-        }
+        .footer-logo:hover { transform: scale(1.08); }
 
         .instagram-icon-link {
             display: inline-flex;
@@ -459,28 +342,10 @@
             transition: all 0.2s;
         }
 
-        .instagram-icon-link:hover {
-            background: var(--gold);
-            color: var(--burgundy-dark);
-            transform: scale(1.1);
-        }
-
-        .instagram-icon-link svg {
-            width: 16px;
-            height: 16px;
-            fill: currentColor;
-        }
-
-        footer a.text-link {
-            color: var(--gold-light);
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        footer a.text-link:hover {
-            text-decoration: underline;
-            color: white;
-        }
+        .instagram-icon-link:hover { background: var(--gold); color: var(--burgundy-dark); transform: scale(1.1); }
+        .instagram-icon-link svg { width: 16px; height: 16px; fill: currentColor; }
+        footer a.text-link { color: var(--gold-light); text-decoration: none; font-weight: bold; }
+        footer a.text-link:hover { text-decoration: underline; color: white; }
     </style>
 </head>
 <body>
@@ -489,7 +354,7 @@
     <div id="language-screen">
         <div class="lang-card">
             <h1>jt'INvite</h1>
-            <h2>اختر اللغة / Choose Language</h2>
+            <h2>اختر اللغة / Choisir la langue / Choose Language</h2>
             <button class="lang-btn" onclick="selectLanguage('ar')">العربية</button>
             <button class="lang-btn" onclick="selectLanguage('fr')">Français</button>
             <button class="lang-btn" onclick="selectLanguage('en')">English</button>
@@ -499,101 +364,91 @@
     <!-- AUDIO DE FOND -->
     <audio id="bg-music" loop>
         <source src="musique.mp3" type="audio/mpeg">
-        Votre navigateur ne supporte pas l'audio.
     </audio>
     <button class="audio-control" id="audio-toggle" onclick="toggleAudio()" title="Musique">🎵</button>
 
-    <!-- CONTENU PRINCIPAL PLEIN ÉCRAN SMARTPHONE -->
+    <!-- CONTENU PRINCIPAL -->
     <div id="main-content">
-        
-        <!-- EN-TÊTE ORNEMENTAL -->
+
         <div class="ornament-header">
             <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-            <div class="sub-bismillah" id="sub-bismillah-text">والصلاة والسلام على أشرف المرسلين</div>
+            <div class="sub-bismillah" id="sub-bismillah-text"></div>
             <div class="divider-ornament">❖</div>
         </div>
 
-        <!-- NOMS DU PÈRE ET DE LA MÈRE -->
-        <div class="family-intro" id="family-intro-text">تتشرف عائلة</div>
-        <div class="family-name" id="family-name-text">السيد محمد رشاد بوشوشة<br>وحرمه ثريا الوسلاتي</div>
+        <div class="family-intro" id="family-intro-text"></div>
+        <div class="family-name" id="family-name-text"></div>
 
-        <!-- TITRE ARABESQUE : حنة السلطان / ابنهما / خليل -->
         <div class="royal-title-block">
-            <div class="arabesque-event-title" id="event-title-display">حنة السلطان</div>
-            <div class="arabesque-son-label" id="son-label-display">ابنهما</div>
-            <div class="arabesque-groom-name" id="groom-name-display">خليل</div>
+            <div class="arabesque-event-title" id="event-title-display"></div>
+            <div class="arabesque-son-label" id="son-label-display"></div>
+            <div class="arabesque-groom-name" id="groom-name-display"></div>
         </div>
 
-        <!-- CADRE ROYAL & PHOTO CENTRÉE DE KHALIL -->
         <div class="photo-frame-container">
             <img src="photo-khalil.jpg" alt="Khalil" class="groom-photo">
         </div>
 
-        <!-- TEXTE CINÉMATIQUE -->
-        <div class="cinematic-text" id="cinematic-text-content">
-            <span class="cinematic-line">السلام عليكم ورحمة الله وبركاته</span>
-            <span class="cinematic-line">اللهم بارك له وبارك عليه وتمم له بالخير والسعادة</span>
-            <span class="cinematic-line">ندعوكم بحرارة لمشاركة فرحتنا في هذه السهرة المميزة.</span>
-        </div>
+        <div class="cinematic-text" id="cinematic-text-content"></div>
 
-        <!-- PROGRAMME & LIEU -->
+        <!-- DATE, PROGRAMME & LIEU -->
         <div class="program-section">
             <div class="program-block">
-                <div class="program-title" id="prog-title-1">حفل عشاء وسهرة</div>
-                <div class="program-time" id="prog-time-text">بداية من الساعة 19:00 مساءً</div>
+                <div class="date-display" id="date-text"></div>
+                <div class="program-title" id="prog-title-1"></div>
+                <div class="program-time" id="prog-time-text"></div>
             </div>
-            
+
             <div class="divider-ornament" style="margin: 8px 0 12px;">❖</div>
 
             <div class="program-block">
-                <div class="venue-name" id="venue-name-text">قاعة الأفراح لؤلؤة (La Perle)</div>
-                <div class="venue-city" id="venue-city-text">منوبة، تونس</div>
-                <a href="https://maps.google.com/?q=R35R+X7M,+Manouba,+Tunisie" target="_blank" class="map-btn" id="map-btn-text">
-                    📍 الموقع على الخريطة
-                </a>
+                <div class="venue-name" id="venue-name-text"></div>
+                <div class="venue-city" id="venue-city-text"></div>
+                <div class="action-row">
+                    <a href="https://maps.google.com/?q=R35R+X7M,+Manouba,+Tunisie" target="_blank" rel="noopener" class="map-btn" id="map-btn-text"></a>
+                    <button type="button" class="map-btn" id="cal-btn-text" onclick="addToCalendar()"></button>
+                </div>
             </div>
         </div>
 
-        <!-- FORMULAIRE RSVP DIRECT VERS EMAIL -->
+        <!-- RSVP -->
         <div class="rsvp-container">
-            <h3 id="rsvp-heading">تأكيد الحضور (RSVP)</h3>
-            <form action="https://script.google.com/macros/s/AKfycbwXhajVKEHanJtzncyP3OWaOro9M89ZtMqsmX9WnacPNeRCrTPmPIWfoWFwFuZFbztO/exec" method="POST">
+            <h3 id="rsvp-heading"></h3>
+            <form id="rsvp-form" action="https://script.google.com/macros/s/AKfycbwXhajVKEHanJtzncyP3OWaOro9M89ZtMqsmX9WnacPNeRCrTPmPIWfoWFwFuZFbztO/exec" method="POST">
                 <div class="form-group">
-                    <label id="label-name">الاسم واللقب :</label>
-                    <input type="text" name="Nom_Invite" required placeholder="Votre nom complet">
+                    <label id="label-name" for="f-name"></label>
+                    <input type="text" id="f-name" name="Nom_Invite" required>
                 </div>
                 <div class="form-group">
-                    <label id="label-presence">حالة الحضور :</label>
-                    <select name="Presence">
-                        <option value="Sera present">حاضر بحول الله (Présent)</option>
-                        <option value="Absent">للأسف لن أتمكن (Absent)</option>
+                    <label id="label-presence" for="f-presence"></label>
+                    <select id="f-presence" name="Presence">
+                        <option value="Sera present" id="opt-yes"></option>
+                        <option value="Absent" id="opt-no"></option>
                     </select>
                 </div>
                 <div class="form-group">
-                    <label id="label-msg">رسالة للعريس :</label>
-                    <textarea name="Message" rows="2" placeholder="Votre petit mot pour Khalil..."></textarea>
+                    <label id="label-msg" for="f-msg"></label>
+                    <textarea id="f-msg" name="Message" rows="2"></textarea>
                 </div>
-                <button type="submit" class="submit-btn" id="submit-btn-text">إرسال الرد</button>
+                <button type="submit" class="submit-btn" id="submit-btn-text"></button>
             </form>
+            <div class="thanks-msg" id="thanks-msg"></div>
         </div>
 
-        <!-- BANNIÈRE PIED DE PAGE JT'INVITE AVEC LIEN INSTAGRAM ET NETLIFY -->
         <footer>
             <div class="footer-content">
-                <!-- Logo cliquable vers Instagram -->
-                <a href="https://www.instagram.com/jt_invite" target="_blank" class="footer-logo-link" title="Suivez jt'INvite sur Instagram">
+                <a href="https://www.instagram.com/jt_invite" target="_blank" rel="noopener" class="footer-logo-link" title="jt'INvite Instagram">
                     <img src="logo-jtinvite.png" alt="Logo jt'INvite" class="footer-logo">
                 </a>
-                
-                <span id="footer-credit">Créé par jt'INvite</span>
 
-                <!-- Icône Instagram dédiée -->
-                <a href="https://www.instagram.com/jt_invite" target="_blank" class="instagram-icon-link" title="Instagram jt'INvite">
+                <span id="footer-credit"></span>
+
+                <a href="https://www.instagram.com/jt_invite" target="_blank" rel="noopener" class="instagram-icon-link" title="Instagram jt'INvite">
                     <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
                 </a>
 
                 <span>•</span>
-                <a href="https://jtinvite.netlify.app" target="_blank" class="text-link">jtinvite.netlify.app</a>
+                <a href="https://jtinvite.netlify.app" target="_blank" rel="noopener" class="text-link">jtinvite.netlify.app</a>
             </div>
         </footer>
 
@@ -613,16 +468,26 @@
                     "اللهم بارك له وبارك عليه وتمم له بالخير والسعادة",
                     "بحضوركم تكتمل فرحتنا، ويسعدنا دعوتكم لحضور حفل العشاء والسهرة."
                 ],
+                date: "الجمعة 26 مارس 2027",
                 progTitle: "حفل عشاء وسهرة",
                 progTime: "بداية من الساعة 19:00 مساءً",
                 venueName: "قاعة الأفراح لؤلؤة (La Perle)",
                 venueCity: "منوبة، تونس",
                 mapBtn: "📍 الموقع على الخريطة",
+                calBtn: "📅 أضف إلى التقويم",
                 rsvpHeading: "تأكيد الحضور (RSVP)",
                 labelName: "الاسم واللقب :",
+                placeholderName: "اسمك الكامل",
                 labelPresence: "حالة الحضور :",
+                optYes: "حاضر بحول الله",
+                optNo: "للأسف لن أتمكن من الحضور",
                 labelMsg: "رسالة للعريس :",
+                placeholderMsg: "كلمة صغيرة لخليل...",
                 submitBtn: "إرسال الرد",
+                sending: "جارٍ الإرسال...",
+                thanks: "شكرًا لكم! تم تسجيل ردكم بنجاح 💛",
+                error: "حدث خطأ، يرجى المحاولة مرة أخرى.",
+                calTitle: "حنة السلطان - خليل",
                 footerCredit: "صُنع بواسطة jt'INvite"
             },
             fr: {
@@ -637,23 +502,33 @@
                     "Que Dieu le bénisse et comble sa vie de bonheur et de prospérité.",
                     "Nous avons l'immense joie de vous convier au dîner et à la soirée."
                 ],
+                date: "Vendredi 26 mars 2027",
                 progTitle: "Dîner et Soirée",
                 progTime: "À partir de 19h00",
                 venueName: "Salle des Fêtes La Perle (لؤلؤة)",
                 venueCity: "Manouba, Tunisie",
                 mapBtn: "📍 Ouvrir sur Google Maps",
+                calBtn: "📅 Ajouter au calendrier",
                 rsvpHeading: "Confirmation de présence (RSVP)",
                 labelName: "Nom et Prénom :",
+                placeholderName: "Votre nom complet",
                 labelPresence: "Statut de présence :",
+                optYes: "Présent, avec plaisir",
+                optNo: "Malheureusement absent",
                 labelMsg: "Un mot pour le marié :",
+                placeholderMsg: "Votre petit mot pour Khalil...",
                 submitBtn: "Envoyer ma réponse",
+                sending: "Envoi en cours...",
+                thanks: "Merci ! Votre réponse a bien été enregistrée 💛",
+                error: "Une erreur est survenue, veuillez réessayer.",
+                calTitle: "Soirée Jeune de Khalil",
                 footerCredit: "Créé par jt'INvite"
             },
             en: {
                 subBismillah: "Blessings upon our beloved Khalil",
                 familyIntro: "The family of",
                 familyName: "Mr. Mohamed Rached Bouchoucha<br>& his wife Thouraya Oueslati",
-                eventTitle: "Khalil's Bachelor Evening",
+                eventTitle: "Khalil's Henna Night",
                 sonLabel: "their beloved son",
                 groomName: "Khalil",
                 cinematicLines: [
@@ -661,58 +536,77 @@
                     "May God bless him and fill his life with joy and happiness.",
                     "We are honored to invite you to the celebratory dinner and evening party."
                 ],
+                date: "Friday, March 26, 2027",
                 progTitle: "Dinner & Evening Party",
                 progTime: "Starting at 7:00 PM",
                 venueName: "La Perle Banquet Hall (لؤلؤة)",
                 venueCity: "Manouba, Tunisia",
                 mapBtn: "📍 View on Google Maps",
+                calBtn: "📅 Add to calendar",
                 rsvpHeading: "RSVP / Confirmation",
                 labelName: "Full Name :",
+                placeholderName: "Your full name",
                 labelPresence: "Attendance :",
+                optYes: "Attending, with pleasure",
+                optNo: "Unfortunately unable to attend",
                 labelMsg: "Message for the groom :",
+                placeholderMsg: "Your little note for Khalil...",
                 submitBtn: "Send RSVP",
+                sending: "Sending...",
+                thanks: "Thank you! Your reply has been recorded 💛",
+                error: "Something went wrong, please try again.",
+                calTitle: "Khalil's Henna Night",
                 footerCredit: "Created by jt'INvite"
             }
         };
 
         const music = document.getElementById('bg-music');
         let musicPlaying = false;
+        let currentLang = 'fr';
+
+        function $(id) { return document.getElementById(id); }
 
         function selectLanguage(lang) {
-            document.getElementById('language-screen').style.display = 'none';
-            document.getElementById('main-content').style.display = 'flex';
+            currentLang = lang;
+            $('language-screen').style.display = 'none';
+            $('main-content').style.display = 'flex';
 
             document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
             document.documentElement.lang = lang;
 
             const t = translations[lang];
-            document.getElementById('sub-bismillah-text').innerHTML = t.subBismillah;
-            document.getElementById('family-intro-text').innerHTML = t.familyIntro;
-            document.getElementById('family-name-text').innerHTML = t.familyName;
-            document.getElementById('event-title-display').innerHTML = t.eventTitle;
-            document.getElementById('son-label-display').innerHTML = t.sonLabel;
-            document.getElementById('groom-name-display').innerHTML = t.groomName;
+            $('sub-bismillah-text').innerHTML = t.subBismillah;
+            $('family-intro-text').innerHTML = t.familyIntro;
+            $('family-name-text').innerHTML = t.familyName;
+            $('event-title-display').innerHTML = t.eventTitle;
+            $('son-label-display').innerHTML = t.sonLabel;
+            $('groom-name-display').innerHTML = t.groomName;
 
-            const cinematicContainer = document.getElementById('cinematic-text-content');
-            cinematicContainer.innerHTML = t.cinematicLines
+            $('cinematic-text-content').innerHTML = t.cinematicLines
                 .map(line => `<span class="cinematic-line">${line}</span>`)
                 .join('');
 
-            document.getElementById('prog-title-1').innerHTML = t.progTitle;
-            document.getElementById('prog-time-text').innerHTML = t.progTime;
-            document.getElementById('venue-name-text').innerHTML = t.venueName;
-            document.getElementById('venue-city-text').innerHTML = t.venueCity;
-            document.getElementById('map-btn-text').innerHTML = t.mapBtn;
-            document.getElementById('rsvp-heading').innerHTML = t.rsvpHeading;
-            document.getElementById('label-name').innerHTML = t.labelName;
-            document.getElementById('label-presence').innerHTML = t.labelPresence;
-            document.getElementById('label-msg').innerHTML = t.labelMsg;
-            document.getElementById('submit-btn-text').innerHTML = t.submitBtn;
-            document.getElementById('footer-credit').innerHTML = t.footerCredit;
+            $('date-text').innerHTML = t.date;
+            $('prog-title-1').innerHTML = t.progTitle;
+            $('prog-time-text').innerHTML = t.progTime;
+            $('venue-name-text').innerHTML = t.venueName;
+            $('venue-city-text').innerHTML = t.venueCity;
+            $('map-btn-text').innerHTML = t.mapBtn;
+            $('cal-btn-text').innerHTML = t.calBtn;
+            $('rsvp-heading').innerHTML = t.rsvpHeading;
+            $('label-name').innerHTML = t.labelName;
+            $('f-name').placeholder = t.placeholderName;
+            $('label-presence').innerHTML = t.labelPresence;
+            $('opt-yes').innerHTML = t.optYes;
+            $('opt-no').innerHTML = t.optNo;
+            $('label-msg').innerHTML = t.labelMsg;
+            $('f-msg').placeholder = t.placeholderMsg;
+            $('submit-btn-text').innerHTML = t.submitBtn;
+            $('footer-credit').innerHTML = t.footerCredit;
 
             music.play().then(() => {
                 musicPlaying = true;
-                document.getElementById('audio-toggle').innerHTML = '🔊';
+                $('audio-toggle').innerHTML = '🔊';
             }).catch(() => {
                 console.log("Lecture audio automatique bloquée par le navigateur.");
             });
@@ -721,14 +615,77 @@
         function toggleAudio() {
             if (musicPlaying) {
                 music.pause();
-                document.getElementById('audio-toggle').innerHTML = '🔇';
+                $('audio-toggle').innerHTML = '🔇';
                 musicPlaying = false;
             } else {
                 music.play();
-                document.getElementById('audio-toggle').innerHTML = '🔊';
+                $('audio-toggle').innerHTML = '🔊';
                 musicPlaying = true;
             }
         }
+
+        /* AJOUT AU CALENDRIER : vendredi 26 mars 2027, 19h30 (heure de Tunis) */
+        function addToCalendar() {
+            const t = translations[currentLang];
+            const ics = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//jt\'INvite//FR',
+                'BEGIN:VEVENT',
+                'UID:khalil-20270326@jtinvite',
+                'DTSTAMP:20261201T000000Z',
+                'DTSTART;TZID=Africa/Tunis:20270326T193000',
+                'DTEND;TZID=Africa/Tunis:20270327T010000',
+                'SUMMARY:' + t.calTitle,
+                'LOCATION:La Perle\\, Manouba\\, Tunisie',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+            const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'invitation-khalil.ics';
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+        }
+
+        /* ENVOI RSVP SANS QUITTER LA PAGE */
+        $('rsvp-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const t = translations[currentLang];
+            const form = e.target;
+            const btn = $('submit-btn-text');
+            btn.disabled = true;
+            btn.innerHTML = t.sending;
+            try {
+                await fetch(form.action, { method: 'POST', mode: 'no-cors', body: new FormData(form) });
+                form.style.display = 'none';
+                $('thanks-msg').innerHTML = t.thanks;
+                $('thanks-msg').style.display = 'block';
+            } catch (err) {
+                btn.disabled = false;
+                btn.innerHTML = t.submitBtn;
+                alert(t.error);
+            }
+        });
     </script>
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
